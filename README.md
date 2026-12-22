@@ -1,7 +1,9 @@
 # CyberForce-2026
 A collection of the deliverables we worked on for CyberForce 2026 under UTSA.\
 To give some information about CyberForce if you are not familiar, it is a cybersecurity competition
-ran by the DOE that UTSA participates in every year since 2023.\
+ran by the DOE that UTSA participates in every year since 2023.
+
+
 We are tasked with many different tasks, such as looking for indicators of compromise (IoC) on both traditional and SCADA servers,
 solve various different CTF problems, harden servers, communicate insights to a C-Suite board, and create security documentation.\
 Three weeks prior to the final day of comp, we are tasked with filming a video for a fictional C-Suite board discussing risk and creating a document
